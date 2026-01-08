@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "name": "Margherita",
+    "price": 12.99,
+    "ingredients": ["tomato sauce", "fresh mozzarella", "basil", "olive oil"],
+    "category": "classic",
+    "imageUrl": "/pizzas/margherita.jpg",
+    "description": "The timeless classic with San Marzano tomatoes, fresh mozzarella, and aromatic basil leaves.",
+    "isVegetarian": true
+  },
+  {
+    "id": "2",
+    "name": "Pepperoni",
+    "price": 14.99,
+    "ingredients": ["tomato sauce", "mozzarella", "pepperoni", "oregano"],
+    "category": "classic",
+    "imageUrl": "/pizzas/pepperoni.jpg",
+    "description": "A crowd favorite loaded with crispy pepperoni and melted mozzarella cheese.",
+    "isVegetarian": false
+  },
+  {
+    "id": "3",
+    "name": "Hawaiian",
+    "price": 15.99,
+    "ingredients": ["tomato sauce", "mozzarella", "ham", "pineapple"],
+    "category": "specialty",
+    "imageUrl": "/pizzas/hawaiian.jpg",
+    "description": "Sweet and savory combination of juicy pineapple chunks and premium ham.",
+    "isVegetarian": false
+  },
+  {
+    "id": "4",
+    "name": "Quattro Formaggi",
+    "price": 16.99,
+    "ingredients": ["mozzarella", "gorgonzola", "parmesan", "fontina"],
+    "category": "specialty",
+    "imageUrl": "/pizzas/quattro-formaggi.jpg",
+    "description": "A cheese lover's dream featuring four artisanal Italian cheeses.",
+    "isVegetarian": true
+  },
+  {
+    "id": "5",
+    "name": "BBQ Chicken",
+    "price": 17.99,
+    "ingredients": ["bbq sauce", "mozzarella", "grilled chicken", "red onion", "cilantro"],
+    "category": "specialty",
+    "imageUrl": "/pizzas/bbq-chicken.jpg",
+    "description": "Smoky BBQ sauce with tender grilled chicken and caramelized onions.",
+    "isVegetarian": false
+  },
+  {
+    "id": "6",
+    "name": "Veggie Supreme",
+    "price": 15.99,
+    "ingredients": ["tomato sauce", "mozzarella", "bell peppers", "mushrooms", "olives", "onion"],
+    "category": "vegetarian",
+    "imageUrl": "/pizzas/veggie-supreme.jpg",
+    "description": "A garden-fresh medley of colorful vegetables on a crispy crust.",
+    "isVegetarian": true
+  },
+  {
+    "id": "7",
+    "name": "Meat Lovers",
+    "price": 18.99,
+    "ingredients": ["tomato sauce", "mozzarella", "pepperoni", "sausage", "bacon", "ham"],
+    "category": "specialty",
+    "imageUrl": "/pizzas/meat-lovers.jpg",
+    "description": "For the carnivore in you - loaded with four premium meats.",
+    "isVegetarian": false
+  },
+  {
+    "id": "8",
+    "name": "Mediterranean",
+    "price": 16.99,
+    "ingredients": ["olive oil", "feta", "olives", "sun-dried tomatoes", "spinach", "artichokes"],
+    "category": "vegetarian",
+    "imageUrl": "/pizzas/mediterranean.jpg",
+    "description": "A taste of the Mediterranean with feta, olives, and fresh vegetables.",
+    "isVegetarian": true
+  }
+]
